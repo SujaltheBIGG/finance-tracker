@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Sure: The personal finance app for everyone</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="title" content="Sure: The personal finance app for everyone by everyone">
+        <meta name="description" content="Sure: The personal finance app for everyone by everyone">
+        <meta name="keywords" content="personal finance, budgeting, financial tracking, open source, self-hosted">
+        <meta name="author" content="Sure">
+        <meta name="robots" content="index, follow">
+        <meta name="language" content="English">
+        <meta name="revisit-after" content="7 days">
+        <meta name="distribution" content="global">
+        <meta name="rating" content="general">
+        <meta name="csrf-param" content="authenticity_token"/>
+        <meta name="csrf-token" content="kPtKZoqAo3X4Z29XhmWNzCC2w-BKoogk2cwJ4b-GIZxZMPaYXffHiN2DeBHqcRNe_Q96wS-mJi4EpxbAHXE2CA"/>
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+        <link rel="manifest" href="/site.webmanifest">
+        <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#F9F9F9">
+        <meta name="msapplication-TileColor" content="#F9F9F9">
+        <meta name="theme-color" content="#F9F9F9">
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://sure.am/">
+        <meta property="og:title" content="Sure">
+        <meta property="og:description" content="Sure: The personal finance app for everyone by everyone">
+        <meta property="og:image" content="https://sure.am/assets/meta-5dc05fa6.jpg">
+        <meta property="og:site_name" content="Sure">
+        <link rel="canonical" href="https://sure.am/"/>
+        <!-- Twitter -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Sure">
+        <meta name="twitter:site" content="@sure">
+        <meta name="twitter:creator" content="@sure">
+        <meta name="twitter:description" content="Sure: The personal finance app for everyone by everyone">
+        <meta name="twitter:image" content="https://sure.am/assets/meta-5dc05fa6.jpg">
+        <link rel="stylesheet" href="/assets/tailwind-4123a602.css" data-turbo-track="reload"/>
+        <link rel="stylesheet" href="/assets/inter-font-1d90a608.css" data-turbo-track="reload"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="/assets/application-c2cd8c57.css" data-turbo-track="reload"/>
+        <link rel="stylesheet" href="/assets/hotwire_combobox-f35a07fc.css"/>
+        <script type="importmap" data-turbo-track="reload">
+            {
+                "imports": {
+                    "controllers/hw_combobox_controller": "/assets/hotwire_combobox.esm-4f9dbfdf.js",
+                    "application": "/assets/application-bfcdf840.js",
+                    "@hotwired/turbo-rails": "/assets/turbo.min-3a2e143f.js",
+                    "@hotwired/stimulus": "/assets/stimulus.min-4b1e420e.js",
+                    "@hotwired/stimulus-loading": "/assets/stimulus-loading-1fc53fe7.js",
+                    "@maybe/tailwindcolors": "/assets/tailwindColors-2d626322.js",
+                    "d3": "/assets/d3-60236c5c.js",
+                    "d3-array": "/assets/d3-array-0c7d9888.js",
+                    "d3-axis": "/assets/d3-axis-b36a636d.js",
+                    "d3-brush": "/assets/d3-brush-4e748a89.js",
+                    "d3-chord": "/assets/d3-chord-e4153ea7.js",
+                    "d3-color": "/assets/d3-color-f687d1dd.js",
+                    "d3-contour": "/assets/d3-contour-f87fd264.js",
+                    "d3-delaunay": "/assets/d3-delaunay-2fd1d72a.js",
+                    "d3-dispatch": "/assets/d3-dispatch-2a49976f.js",
+                    "d3-drag": "/assets/d3-drag-be2a34f3.js",
+                    "d3-dsv": "/assets/d3-dsv-c55b534b.js",
+                    "d3-ease": "/assets/d3-ease-b083cb5c.js",
+                    "d3-fetch": "/assets/d3-fetch-7645d54b.js",
+                    "d3-force": "/assets/d3-force-14bd7314.js",
+                    "d3-format": "/assets/d3-format-7732ba05.js",
+                    "d3-geo": "/assets/d3-geo-901ad84c.js",
+                    "d3-hierarchy": "/assets/d3-hierarchy-5f15cb23.js",
+                    "d3-interpolate": "/assets/d3-interpolate-c8b2d5c5.js",
+                    "d3-path": "/assets/d3-path-789d6c9f.js",
+                    "d3-polygon": "/assets/d3-polygon-ddff4f1c.js",
+                    "d3-quadtree": "/assets/d3-quadtree-51978a24.js",
+                    "d3-random": "/assets/d3-random-a2627af1.js",
+                    "d3-scale": "/assets/d3-scale-b8d54921.js",
+                    "d3-scale-chromatic": "/assets/d3-scale-chromatic-1485b114.js",
+                    "d3-selection": "/assets/d3-selection-51dfc953.js",
+                    "d3-shape": "/assets/d3-shape-16631a82.js",
+                    "d3-time": "/assets/d3-time-51389106.js",
+                    "d3-time-format": "/assets/d3-time-format-7affbc81.js",
+                    "d3-timer": "/assets/d3-timer-25cc250a.js",
+                    "d3-transition": "/assets/d3-transition-1a73e702.js",
+                    "d3-zoom": "/assets/d3-zoom-d664a9db.js",
+                    "delaunator": "/assets/delaunator-fc08577a.js",
+                    "internmap": "/assets/internmap-ade21731.js",
+                    "robust-predicates": "/assets/robust-predicates-30d347b8.js",
+                    "autonumeric": "/assets/autonumeric-eacb04cb.js",
+                    "masonry-layout": "/assets/masonry-layout-346df49a.js",
+                    "desandro-matches-selector": "/assets/desandro-matches-selector-43743f4d.js",
+                    "ev-emitter": "/assets/ev-emitter-49805076.js",
+                    "fizzy-ui-utils": "/assets/fizzy-ui-utils-50a5a334.js",
+                    "get-size": "/assets/get-size-56fea7de.js",
+                    "outlayer": "/assets/outlayer-e2b35f4a.js",
+                    "controllers/application": "/assets/controllers/application-3affb389.js",
+                    "controllers/assistant_tabs_controller": "/assets/controllers/assistant_tabs_controller-31de4a95.js",
+                    "controllers/auto_submit_form_controller": "/assets/controllers/auto_submit_form_controller-37da3163.js",
+                    "controllers/autonumeric_controller": "/assets/controllers/autonumeric_controller-3730567a.js",
+                    "controllers/bank_search_controller": "/assets/controllers/bank_search_controller-d244aef5.js",
+                    "controllers/clipboard_controller": "/assets/controllers/clipboard_controller-2c5f4b4f.js",
+                    "controllers/countdown_controller": "/assets/controllers/countdown_controller-9d9fa859.js",
+                    "controllers/dropdown_controller": "/assets/controllers/dropdown_controller-1ae57039.js",
+                    "controllers/exchange_rate_url_controller": "/assets/controllers/exchange_rate_url_controller-72ec2a97.js",
+                    "controllers/faq_controller": "/assets/controllers/faq_controller-832ec563.js",
+                    "controllers": "/assets/controllers/index-c3f5d3c4.js",
+                    "controllers/insider_trades_controller": "/assets/controllers/insider_trades_controller-66ebc6ab.js",
+                    "controllers/lock_toggle_controller": "/assets/controllers/lock_toggle_controller-ef9b4a06.js",
+                    "controllers/masonry_controller": "/assets/controllers/masonry_controller-2f3d4cba.js",
+                    "controllers/milestone_story_controller": "/assets/controllers/milestone_story_controller-b35250e1.js",
+                    "controllers/mortgage_rate_select_controller": "/assets/controllers/mortgage_rate_select_controller-206d6a25.js",
+                    "controllers/navbar_controller": "/assets/controllers/navbar_controller-8816e204.js",
+                    "controllers/pricing_controller": "/assets/controllers/pricing_controller-3fb1c89f.js",
+                    "controllers/range_input_controller": "/assets/controllers/range_input_controller-b3fe2250.js",
+                    "controllers/risk_level_text_color_controller": "/assets/controllers/risk_level_text_color_controller-cb7d037e.js",
+                    "controllers/section_links_controller": "/assets/controllers/section_links_controller-aff8faac.js",
+                    "controllers/select_controller": "/assets/controllers/select_controller-a349ecb3.js",
+                    "controllers/stack_bar_chart_controller": "/assets/controllers/stack_bar_chart_controller-f07914a0.js",
+                    "controllers/stock_cache_controller": "/assets/controllers/stock_cache_controller-7e811d71.js",
+                    "controllers/stocks_allocator_controller": "/assets/controllers/stocks_allocator_controller-9c2aca3a.js",
+                    "controllers/synchronized_input_controller": "/assets/controllers/synchronized_input_controller-3814abf3.js",
+                    "controllers/synchronized_ranges_controller": "/assets/controllers/synchronized_ranges_controller-cc6ba5a4.js",
+                    "controllers/tabs_controller": "/assets/controllers/tabs_controller-dd8dad93.js",
+                    "controllers/time_series_bar_chart_controller": "/assets/controllers/time_series_bar_chart_controller-6037eab9.js",
+                    "controllers/time_series_bogleheads_growth_chart_controller": "/assets/controllers/time_series_bogleheads_growth_chart_controller-9290dc5d.js",
+                    "controllers/time_series_exchange_rate_chart_controller": "/assets/controllers/time_series_exchange_rate_chart_controller-ecb37aeb.js",
+                    "controllers/time_series_two_lines_chart_controller": "/assets/controllers/time_series_two_lines_chart_controller-9c6d3fbe.js"
+                }
+            }</script>
+        <link rel="modulepreload" href="/assets/hotwire_combobox.esm-4f9dbfdf.js">
+        <link rel="modulepreload" href="/assets/application-bfcdf840.js">
+        <link rel="modulepreload" href="/assets/turbo.min-3a2e143f.js">
+        <link rel="modulepreload" href="/assets/stimulus.min-4b1e420e.js">
+        <link rel="modulepreload" href="/assets/stimulus-loading-1fc53fe7.js">
+        <link rel="modulepreload" href="/assets/tailwindColors-2d626322.js">
+        <link rel="modulepreload" href="/assets/d3-60236c5c.js">
+        <link rel="modulepreload" href="/assets/d3-array-0c7d9888.js">
+        <link rel="modulepreload" href="/assets/d3-axis-b36a636d.js">
+        <link rel="modulepreload" href="/assets/d3-brush-4e748a89.js">
+        <link rel="modulepreload" href="/assets/d3-chord-e4153ea7.js">
+        <link rel="modulepreload" href="/assets/d3-color-f687d1dd.js">
+        <link rel="modulepreload" href="/assets/d3-contour-f87fd264.js">
+        <link rel="modulepreload" href="/assets/d3-delaunay-2fd1d72a.js">
+        <link rel="modulepreload" href="/assets/d3-dispatch-2a49976f.js">
+        <link rel="modulepreload" href="/assets/d3-drag-be2a34f3.js">
+        <link rel="modulepreload" href="/assets/d3-dsv-c55b534b.js">
+        <link rel="modulepreload" href="/assets/d3-ease-b083cb5c.js">
+        <link rel="modulepreload" href="/assets/d3-fetch-7645d54b.js">
+        <link rel="modulepreload" href="/assets/d3-force-14bd7314.js">
+        <link rel="modulepreload" href="/assets/d3-format-7732ba05.js">
+        <link rel="modulepreload" href="/assets/d3-geo-901ad84c.js">
+        <link rel="modulepreload" href="/assets/d3-hierarchy-5f15cb23.js">
+        <link rel="modulepreload" href="/assets/d3-interpolate-c8b2d5c5.js">
+        <link rel="modulepreload" href="/assets/d3-path-789d6c9f.js">
+        <link rel="modulepreload" href="/assets/d3-polygon-ddff4f1c.js">
+        <link rel="modulepreload" href="/assets/d3-quadtree-51978a24.js">
+        <link rel="modulepreload" href="/assets/d3-random-a2627af1.js">
+        <link rel="modulepreload" href="/assets/d3-scale-b8d54921.js">
+        <link rel="modulepreload" href="/assets/d3-scale-chromatic-1485b114.js">
+        <link rel="modulepreload" href="/assets/d3-selection-51dfc953.js">
+        <link rel="modulepreload" href="/assets/d3-shape-16631a82.js">
+        <link rel="modulepreload" href="/assets/d3-time-51389106.js">
+        <link rel="modulepreload" href="/assets/d3-time-format-7affbc81.js">
+        <link rel="modulepreload" href="/assets/d3-timer-25cc250a.js">
+        <link rel="modulepreload" href="/assets/d3-transition-1a73e702.js">
+        <link rel="modulepreload" href="/assets/d3-zoom-d664a9db.js">
+        <link rel="modulepreload" href="/assets/delaunator-fc08577a.js">
+        <link rel="modulepreload" href="/assets/internmap-ade21731.js">
+        <link rel="modulepreload" href="/assets/robust-predicates-30d347b8.js">
+        <link rel="modulepreload" href="/assets/autonumeric-eacb04cb.js">
+        <link rel="modulepreload" href="/assets/masonry-layout-346df49a.js">
+        <link rel="modulepreload" href="/assets/desandro-matches-selector-43743f4d.js">
+        <link rel="modulepreload" href="/assets/ev-emitter-49805076.js">
+        <link rel="modulepreload" href="/assets/fizzy-ui-utils-50a5a334.js">
+        <link rel="modulepreload" href="/assets/get-size-56fea7de.js">
+        <link rel="modulepreload" href="/assets/outlayer-e2b35f4a.js">
+        <link rel="modulepreload" href="/assets/controllers/application-3affb389.js">
+        <link rel="modulepreload" href="/assets/controllers/assistant_tabs_controller-31de4a95.js">
+        <link rel="modulepreload" href="/assets/controllers/auto_submit_form_controller-37da3163.js">
+        <link rel="modulepreload" href="/assets/controllers/autonumeric_controller-3730567a.js">
+        <link rel="modulepreload" href="/assets/controllers/bank_search_controller-d244aef5.js">
+        <link rel="modulepreload" href="/assets/controllers/clipboard_controller-2c5f4b4f.js">
+        <link rel="modulepreload" href="/assets/controllers/countdown_controller-9d9fa859.js">
+        <link rel="modulepreload" href="/assets/controllers/dropdown_controller-1ae57039.js">
+        <link rel="modulepreload" href="/assets/controllers/exchange_rate_url_controller-72ec2a97.js">
+        <link rel="modulepreload" href="/assets/controllers/faq_controller-832ec563.js">
+        <link rel="modulepreload" href="/assets/controllers/index-c3f5d3c4.js">
+        <link rel="modulepreload" href="/assets/controllers/insider_trades_controller-66ebc6ab.js">
+        <link rel="modulepreload" href="/assets/controllers/lock_toggle_controller-ef9b4a06.js">
+        <link rel="modulepreload" href="/assets/controllers/masonry_controller-2f3d4cba.js">
+        <link rel="modulepreload" href="/assets/controllers/milestone_story_controller-b35250e1.js">
+        <link rel="modulepreload" href="/assets/controllers/mortgage_rate_select_controller-206d6a25.js">
+        <link rel="modulepreload" href="/assets/controllers/navbar_controller-8816e204.js">
+        <link rel="modulepreload" href="/assets/controllers/pricing_controller-3fb1c89f.js">
+        <link rel="modulepreload" href="/assets/controllers/range_input_controller-b3fe2250.js">
+        <link rel="modulepreload" href="/assets/controllers/risk_level_text_color_controller-cb7d037e.js">
+        <link rel="modulepreload" href="/assets/controllers/section_links_controller-aff8faac.js">
+        <link rel="modulepreload" href="/assets/controllers/select_controller-a349ecb3.js">
+        <link rel="modulepreload" href="/assets/controllers/stack_bar_chart_controller-f07914a0.js">
+        <link rel="modulepreload" href="/assets/controllers/stock_cache_controller-7e811d71.js">
+        <link rel="modulepreload" href="/assets/controllers/stocks_allocator_controller-9c2aca3a.js">
+        <link rel="modulepreload" href="/assets/controllers/synchronized_input_controller-3814abf3.js">
+        <link rel="modulepreload" href="/assets/controllers/synchronized_ranges_controller-cc6ba5a4.js">
+        <link rel="modulepreload" href="/assets/controllers/tabs_controller-dd8dad93.js">
+        <link rel="modulepreload" href="/assets/controllers/time_series_bar_chart_controller-6037eab9.js">
+        <link rel="modulepreload" href="/assets/controllers/time_series_bogleheads_growth_chart_controller-9290dc5d.js">
+        <link rel="modulepreload" href="/assets/controllers/time_series_exchange_rate_chart_controller-ecb37aeb.js">
+        <link rel="modulepreload" href="/assets/controllers/time_series_two_lines_chart_controller-9c6d3fbe.js">
+        <script type="module">
+            import "application"
+        </script>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-4BV8QWJGES"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+
+            gtag('config', 'G-4BV8QWJGES');
+        </script>
+        <!-- PostHog -->
+        <script nonce="">
+            !function(t, e) {
+                var o, n, p, r;
+                e.__SV || (window.posthog = e,
+                e._i = [],
+                e.init = function(i, s, a) {
+                    function g(t, e) {
+                        var o = e.split(".");
+                        2 == o.length && (t = t[o[0]],
+                        e = o[1]),
+                        t[e] = function() {
+                            t.push([e].concat(Array.prototype.slice.call(arguments, 0)))
+                        }
+                    }
+                    (p = t.createElement("script")).type = "text/javascript",
+                    p.crossOrigin = "anonymous",
+                    p.async = !0,
+                    p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js",
+                    (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r);
+                    var u = e;
+                    for (void 0 !== a ? u = e[a] = [] : a = "posthog",
+                    u.people = u.people || [],
+                    u.toString = function(t) {
+                        var e = "posthog";
+                        return "posthog" !== a && (e += "." + a),
+                        t || (e += " (stub)"),
+                        e
+                    }
+                    ,
+                    u.people.toString = function() {
+                        return u.toString(1) + ".people (stub)"
+                    }
+                    ,
+                    o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),
+                    n = 0; n < o.length; n++)
+                        g(u, o[n]);
+                    e._i.push([i, s, a])
+                }
+                ,
+                e.__SV = 1)
+            }(document, window.posthog || []);
+            posthog.init('phc_GLEvzM14nF2o1tRcv1l3M2lyYvOtLpTny498NLS76Xr', {
+                api_host: 'https://us.i.posthog.com',
+                defaults: '2025-05-24'
+            });
+        </script>
+    </head>
+    <body class="min-h-screen bg-cover bg-no-repeat" style="background-image: url(/assets/site-bg-e21dd060.svg)">
+        <header class="flex sticky top-0 z-50 flex-wrap">
+            <img alt="Sure Stripe" class="object-cover w-full h-[6px]" src="/assets/border-strip-2574f851.svg"/>
+            <nav class="flex flex-col justify-between w-full py-4 px-4 md:px-6 bg-[hsl(0_0%_97%_/_80%)] bg-blur-xl backdrop-blur-xl md:hidden" data-controller="navbar">
+                <menu class="flex gap-x-2 md:flex font-medium items-center justify-between" data-navbar-target="mobileNavMenu">
+                    <a href="/">
+                        <img alt="Sure Logo" class="h-6" src="/assets/maybe-logo-313d1266.svg"/>
+                    </a>
+                    <div class="flex items-center">
+                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" alt="Menu" class="w-6 h-6" data-navbar-target="menuIcon" data-action="click-&gt;navbar#toggleMobileMenu">
+                            <line x1="5" x2="19" y1="9" y2="9"></line>
+                            <line x1="5" x2="19" y1="15" y2="15"></line>
+                        </svg>
+                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" alt="Close" class="w-6 h-6 hidden" data-navbar-target="closeIcon" data-action="click-&gt;navbar#toggleMobileMenu">
+                            <path d="M18 6 6 18"></path>
+                            <path d="m6 6 12 12"></path>
+                        </svg>
+                    </div>
+                </menu>
+                <div class="fixed inset-x-0 top-[calc(4rem+6px)] transition-opacity duration-300 opacity-0 invisible h-[calc(100vh-4rem-6px)] overflow-y-auto bg-cover bg-no-repeat" style="background-image: url(/assets/site-bg-e21dd060.svg)" data-navbar-target="mobileMenu">
+                    <div class="p-6 flex flex-col gap-6">
+                        <div data-controller="dropdown">
+                            <button data-action="dropdown#toggle" class="flex items-center justify-between w-full text-gray-700">
+                                <span class="text-xl leading-[150%]">Product</span>
+                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 transition-transform" data-dropdown-target="icon">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </button>
+                            <div class="hidden mt-4 space-y-6" data-dropdown-target="content">
+                                <a class="flex items-center gap-x-3 transition ease-in-out duration-150" href="/features/tracking">
+                                    <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md text-gray-800 bg-white border border-gray-300">
+                                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                                            <path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+                                            <path d="m19 9-5 5-4-4-3 3"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="flex flex-col text-sm gap-0">
+                                        <p class="font-medium text-gray-900">Tracking</p>
+                                        <p class="text-sm text-gray-500">Link all your assets and debts</p>
+                                    </div>
+                                </a>
+                                <a class="flex items-center gap-x-3 transition ease-in-out duration-150" href="/features/transactions">
+                                    <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md text-gray-800 bg-white border border-gray-300">
+                                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                                            <rect width="20" height="14" x="2" y="5" rx="2"></rect>
+                                            <line x1="2" x2="22" y1="10" y2="10"></line>
+                                        </svg>
+                                    </div>
+                                    <div class="flex flex-col text-sm gap-0">
+                                        <p class="font-medium text-gray-900">Transactions</p>
+                                        <p class="text-sm text-gray-500">Edit and automate transactions effortlessly.</p>
+                                    </div>
+                                </a>
+                                <a class="flex items-center gap-x-3 transition ease-in-out duration-150" href="/features/budgeting">
+                                    <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md text-gray-800 bg-white border border-gray-300">
+                                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                                            <path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"></path>
+                                            <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="flex flex-col text-sm gap-0">
+                                        <p class="font-medium text-gray-900">Budgeting</p>
+                                        <p class="text-sm text-gray-500">Set limits, track budgets, and optimize finances.</p>
+                                    </div>
+                                </a>
+                                <a class="flex items-center gap-x-3 transition ease-in-out duration-150" href="/features/assistant">
+                                    <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md text-gray-800 bg-white border border-gray-300">
+                                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                                            <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                                            <path d="M20 3v4"></path>
+                                            <path d="M22 5h-4"></path>
+                                            <path d="M4 17v2"></path>
+                                            <path d="M5 18H3"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="flex flex-col text-sm gap-0">
+                                        <p class="font-medium text-gray-900">Assistant</p>
+                                        <p class="text-sm text-gray-500">Ask anything, get answers fast.</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div data-controller="dropdown">
+                            <button data-action="dropdown#toggle" class="flex items-center justify-between w-full text-gray-700">
+                                <span class="text-xl leading-[150%]">Resources</span>
+                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 transition-transform" data-dropdown-target="icon">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </button>
+                            <div class="hidden mt-4" data-dropdown-target="content">
+                                <div class="w-full rounded-xl transform -translate-y-2 transition-all duration-300 ease-in-out group-hover:opacity-100 group-hover:visible">
+                                    <div class="flex flex-col gap-6">
+                                        <div class="grid grid-cols-1">
+                                            <a class="flex h-[150px] group flex-col justify-center w-full rounded-lg gap-6 bg-gray-50 hover:bg-gray-100 transition-all duration-150 p-2" href="/tools">
+                                                <img class="w-fit mx-auto overflow-hidden object-contain" src="/assets/mobile-nav-resources-tools-cebf2615.svg"/>
+                                                <span class="text-sm font-medium leading-5 tracking-normal text-center text-gray-800 group-hover:text-gray-900">
+                                                    Try our tools 
+                                                    <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="inline w-4 h-4">
+                                                        <path d="m9 18 6-6-6-6"></path>
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+                                        <div class="grid grid-rows-1 gap-1 w-[170px]">
+                                            <div class="flex flex-col gap-1 py-3">
+                                                <h3 class="font-mono text-xs uppercase text-gray-400 mb-4">LINKS</h3>
+                                                <div class="flex flex-col gap-2">
+                                                    <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://docs.sure.am">Documentation</a>
+                                                    <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://discord.gg/36ZGBsxYEK">Join Community</a>
+                                                    <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://github.com/we-promise/sure">Self-Host</a>
+                                                    <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://github.com/we-promise/sure">GitHub</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a class="text-xl leading-[150%] text-gray-700" href="/pricing_free">Pricing</a>
+                        <a class="text-xl leading-[150%] flex items-center justify-between text-base text-gray-700" href="https://github.com/we-promise/sure">
+                            Contribute 
+                            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                                <path d="M7 7h10v10"></path>
+                                <path d="M7 17 17 7"></path>
+                            </svg>
+                        </a>
+                        <a class="text-xl leading-[150%] text-gray-700" href="https://docs.sure.am">Docs</a>
+                    </div>
+                </div>
+            </nav>
+            <nav class="items-center justify-between w-full py-4 px-6 bg-[hsl(0_0%_97%_/_80%)] bg-blur-xl backdrop-blur-xl hidden md:flex" data-controller="navbar" data-navbar-hidden-class="hidden">
+                <div class="flex items-center gap-x-3">
+                    <a href="/">
+                        <img alt="Sure Logo" class="h-6" src="/assets/maybe-logo-313d1266.svg"/>
+                    </a>
+                </div>
+                <menu class="text-sm flex items-center justify-between gap-2">
+                    <div class="flex items-center space-x-8">
+                        <!-- Mega Menu Trigger -->
+                        <div class="relative group">
+                            <button class="flex items-center text-gray-700 gap-[6px] px-3 py-1.5 focus:outline-none hover:text-gray-900 hover:bg-alpha-black-50 rounded-[10px]">
+                                <span>Product</span>
+                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="inline w-4 h-4">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </button>
+                            <div class="absolute left-[-10rem] mt-6 p-2 w-[25rem] max-w-md bg-white rounded-xl shadow-lg opacity-0 invisible transform -translate-y-2 transition-all duration-300 ease-in-out group-hover:opacity-100 group-hover:visible">
+                                <div class="grid grid-cols-1">
+                                    <a class="flex items-center p-2 gap-x-3 rounded-lg hover:bg-gray-50 transition ease-in-out duration-150 group/item" href="/features/tracking">
+                                        <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md bg-gray-50 text-gray-400 group-hover/item:text-gray-800 group-hover/item:bg-white group-hover/item:border group-hover/item:border-gray-300">
+                                            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                                <path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+                                                <path d="m19 9-5 5-4-4-3 3"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="flex flex-col text-sm gap-0">
+                                            <p class="font-medium text-gray-900">Tracking</p>
+                                            <p class="text-sm text-gray-500">Link all your assets and debts</p>
+                                        </div>
+                                    </a>
+                                    <a class="flex items-center p-2 gap-x-3 rounded-lg hover:bg-gray-50 transition ease-in-out duration-150 group/item" href="/features/transactions">
+                                        <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md bg-gray-50 text-gray-400 group-hover/item:text-gray-800 group-hover/item:bg-white group-hover/item:border group-hover/item:border-gray-300">
+                                            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                                <rect width="20" height="14" x="2" y="5" rx="2"></rect>
+                                                <line x1="2" x2="22" y1="10" y2="10"></line>
+                                            </svg>
+                                        </div>
+                                        <div class="flex flex-col text-sm gap-0">
+                                            <p class="font-medium text-gray-900">Transactions</p>
+                                            <p class="text-sm text-gray-500">Edit and automate transactions effortlessly.</p>
+                                        </div>
+                                    </a>
+                                    <a class="flex items-center p-2 gap-x-3 rounded-lg hover:bg-gray-50 transition ease-in-out duration-150 group/item" href="/features/budgeting">
+                                        <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md bg-gray-50 text-gray-400 group-hover/item:text-gray-800 group-hover/item:bg-white group-hover/item:border group-hover/item:border-gray-300">
+                                            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                                <path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"></path>
+                                                <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="flex flex-col text-sm gap-0">
+                                            <p class="font-medium text-gray-900">Budgeting</p>
+                                            <p class="text-sm text-gray-500">Set limits, track budgets, and optimize finances.</p>
+                                        </div>
+                                    </a>
+                                    <a class="flex items-center p-2 gap-x-3 rounded-lg hover:bg-gray-50 transition ease-in-out duration-150 group/item" href="/features/assistant">
+                                        <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md bg-gray-50 text-gray-400 group-hover/item:text-gray-800 group-hover/item:bg-white group-hover/item:border group-hover/item:border-gray-300">
+                                            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                                                <path d="M20 3v4"></path>
+                                                <path d="M22 5h-4"></path>
+                                                <path d="M4 17v2"></path>
+                                                <path d="M5 18H3"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="flex flex-col text-sm gap-0">
+                                            <p class="font-medium text-gray-900">Assistant</p>
+                                            <p class="text-sm text-gray-500">Ask anything, get answers fast.</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-8">
+                        <!-- Mega Menu Trigger -->
+                        <div class="relative group">
+                            <button class="flex items-center text-gray-700 gap-[6px] px-3 py-1.5 focus:outline-none hover:text-gray-900 hover:bg-alpha-black-50 rounded-[10px]">
+                                <span>Resources</span>
+                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="inline w-4 h-4">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </button>
+                            <div class="absolute left-[-12rem] mt-6 p-2 w-[30rem] bg-white rounded-xl shadow-lg opacity-0 invisible transform -translate-y-2 transition-all duration-300 ease-in-out group-hover:opacity-100 group-hover:visible">
+                                <div class="grid grid-cols-[1fr_150px] gap-6">
+                                    <div class="grid grid-cols-1">
+                                        <a class="flex h-full group flex-col justify-center w-full rounded-lg gap-4 bg-gray-50 hover:bg-gray-100 transition-all duration-150 p-2" href="/tools">
+                                            <img class="w-full mx-auto overflow-hidden object-cover" src="/assets/nav-resources-tools-0598f3b0.svg"/>
+                                            <span class="text-sm font-medium leading-5 tracking-normal text-center text-gray-800 group-hover:text-gray-900">
+                                                Try our tools 
+                                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="inline w-4 h-4">
+                                                    <path d="m9 18 6-6-6-6"></path>
+                                                </svg>
+                                            </span>
+                                        </a>
+                                    </div>
+                                    <div class="grid grid-rows-1 gap-1 w-[150px]">
+                                        <div class="flex flex-col gap-1 py-3">
+                                            <h3 class="font-mono text-xs uppercase text-gray-400 mb-4">Links</h3>
+                                            <div class="flex flex-col gap-2">
+                                                <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://docs.sure.am">Documentation</a>
+                                                <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://discord.gg/36ZGBsxYEK">Join Community</a>
+                                                <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://github.com/we-promise/sure">Self-Host</a>
+                                                <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://github.com/we-promise/sure">GitHub</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="/pricing_free" class="px-3 py-1.5 text-gray-800 hover:text-gray-9000 hover:bg-alpha-black-50 rounded-xl">Pricing</a>
+                    <a href="https://github.com/we-promise/sure" class="px-3 py-1.5 text-gray-800 hover:text-gray-9000 hover:bg-alpha-black-50 rounded-xl">Contribute</a>
+                </menu>
+                <menu class="flex hidden gap-x-2 md:flex font-medium">
+                    <a class="py-2 px-3 text-sm leading-[18px] text-black group rounded-lg hover:bg-alpha-black-50 bg-transparent border-[1px] border-gray-300 hover:border-gray-300 flex items-center gap-1 shadow-btn-plain-inset-1 shadow-btn-plain-inset-2" href="https://docs.sure.am">Docs</a>
+                    <a class="p-2 pl-3 text-sm leading-[18px] text-white bg-gray-900 rounded-lg group hover:bg-gray-800 border-[1px] border-gray-900 flex items-center gap-1 shadow-btn-dark-inset-1 shadow-btn-dark-inset-2 shadow-btn-dark-inset-3 rainbow-button" href="https://app.sure.am/">
+                        🚀 Try it 
+                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" alt="Menu" class="text-gray-500 group-hover:text-white transition-all duration-150 ease-in-out w-4 h-4">
+                            <path d="m9 18 6-6-6-6"></path>
+                        </svg>
+                    </a>
+                </menu>
+                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" alt="Menu" class="w-6 h-6 md:hidden" data-action="click-&gt;navbar#toggleMobileMenu">
+                    <line x1="4" x2="20" y1="12" y2="12"></line>
+                    <line x1="4" x2="20" y1="6" y2="6"></line>
+                    <line x1="4" x2="20" y1="18" y2="18"></line>
+                </svg>
+                <div class="flex flex-col hidden w-full mt-4 font-medium md:hidden" data-navbar-target="mobileMenu">
+                    <div class="p-6 flex flex-col gap-6">
+                        <div data-controller="dropdown">
+                            <button data-action="dropdown#toggle" class="flex items-center justify-between w-full text-gray-700">
+                                <span class="text-base font-normal">Product</span>
+                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 transition-transform" data-dropdown-target="icon">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </button>
+                            <div class="hidden mt-4 space-y-2" data-dropdown-target="content">
+                                <a class="flex items-center p-2 gap-x-3 rounded-lg hover:bg-gray-50 transition ease-in-out duration-150 group/item" href="/features/tracking">
+                                    <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md bg-gray-50 text-gray-400 group-hover/item:text-gray-800 group-hover/item:bg-white group-hover/item:border group-hover/item:border-gray-300">
+                                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                            <path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+                                            <path d="m19 9-5 5-4-4-3 3"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="flex flex-col text-sm gap-0">
+                                        <p class="font-medium text-gray-900">Tracking</p>
+                                        <p class="text-sm text-gray-500">Link all your assets and debts</p>
+                                    </div>
+                                </a>
+                                <a class="flex items-center p-2 gap-x-3 rounded-lg hover:bg-gray-50 transition ease-in-out duration-150 group/item" href="/features/transactions">
+                                    <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md bg-gray-50 text-gray-400 group-hover/item:text-gray-800 group-hover/item:bg-white group-hover/item:border group-hover/item:border-gray-300">
+                                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                            <rect width="20" height="14" x="2" y="5" rx="2"></rect>
+                                            <line x1="2" x2="22" y1="10" y2="10"></line>
+                                        </svg>
+                                    </div>
+                                    <div class="flex flex-col text-sm gap-0">
+                                        <p class="font-medium text-gray-900">Transactions</p>
+                                        <p class="text-sm text-gray-500">Edit and automate transactions effortlessly.</p>
+                                    </div>
+                                </a>
+                                <a class="flex items-center p-2 gap-x-3 rounded-lg hover:bg-gray-50 transition ease-in-out duration-150 group/item" href="/features/budgeting">
+                                    <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md bg-gray-50 text-gray-400 group-hover/item:text-gray-800 group-hover/item:bg-white group-hover/item:border group-hover/item:border-gray-300">
+                                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                            <path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"></path>
+                                            <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="flex flex-col text-sm gap-0">
+                                        <p class="font-medium text-gray-900">Budgeting</p>
+                                        <p class="text-sm text-gray-500">Set limits, track budgets, and optimize finances.</p>
+                                    </div>
+                                </a>
+                                <a class="flex items-center p-2 gap-x-3 rounded-lg hover:bg-gray-50 transition ease-in-out duration-150 group/item" href="/features/assistant">
+                                    <div class="flex-shrink-0 flex items-center justify-center h-9 w-9 rounded-md bg-gray-50 text-gray-400 group-hover/item:text-gray-800 group-hover/item:bg-white group-hover/item:border group-hover/item:border-gray-300">
+                                        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                            <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                                            <path d="M20 3v4"></path>
+                                            <path d="M22 5h-4"></path>
+                                            <path d="M4 17v2"></path>
+                                            <path d="M5 18H3"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="flex flex-col text-sm gap-0">
+                                        <p class="font-medium text-gray-900">Assistant</p>
+                                        <p class="text-sm text-gray-500">Ask anything, get answers fast.</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div data-controller="dropdown">
+                            <button data-action="dropdown#toggle" class="flex items-center justify-between w-full text-gray-700">
+                                <span class="text-base font-normal">Resources</span>
+                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 transition-transform" data-dropdown-target="icon">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </button>
+                            <div class="hidden mt-4" data-dropdown-target="content">
+                                <div class="absolute left-[-12rem] mt-6 p-2 w-[30rem] bg-white rounded-xl shadow-lg opacity-0 invisible transform -translate-y-2 transition-all duration-300 ease-in-out group-hover:opacity-100 group-hover:visible">
+                                    <div class="grid grid-cols-[1fr_150px] gap-6">
+                                        <div class="grid grid-cols-1">
+                                            <a class="flex h-full group flex-col justify-center w-full rounded-lg gap-4 bg-gray-50 hover:bg-gray-100 transition-all duration-150 p-2" href="/tools">
+                                                <img class="w-full mx-auto overflow-hidden object-cover" src="/assets/nav-resources-tools-0598f3b0.svg"/>
+                                                <span class="text-sm font-medium leading-5 tracking-normal text-center text-gray-800 group-hover:text-gray-900">
+                                                    Try our tools 
+                                                    <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="inline w-4 h-4">
+                                                        <path d="m9 18 6-6-6-6"></path>
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+                                        <div class="grid grid-rows-1 gap-1 w-[150px]">
+                                            <div class="flex flex-col gap-1 py-3">
+                                                <h3 class="font-mono text-xs uppercase text-gray-400 mb-4">Links</h3>
+                                                <div class="flex flex-col gap-2">
+                                                    <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://docs.sure.am">Documentation</a>
+                                                    <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://discord.gg/36ZGBsxYEK">Join Community</a>
+                                                    <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://github.com/we-promise/sure">Self-Host</a>
+                                                    <a class="block text-sm leading-[1.3] tracking-normal text-gray-800 hover:text-gray-900" href="https://github.com/we-promise/sure">GitHub</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a class="text-base text-gray-700" href="/pricing_free">Pricing</a>
+                        <a class="text-base text-gray-700" href="https://github.com/we-promise/sure">Contribute</a>
+                        <div class="flex flex-col gap-3 mt-4">
+                            <a class="w-full py-2 px-3 text-sm text-center text-gray-900 rounded-lg border border-gray-300 hover:bg-gray-50" href="https://app.sure.am">Sign in</a>
+                            <a class="w-full py-2 px-3 text-sm text-center text-white bg-gray-900 rounded-lg hover:bg-gray-800" href="https://app.sure.am/">🚀 Try it </a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="px-3 mx-auto my-10 md:px-4">
+            <article class="bg-contain bg-top bg-no-repeat" style="background-image: url(/assets/main-bg-a663126b.svg)">
+                <section class="max-w-[1140px] mx-auto text-center pb-[80px] bg-contain bg-[top_300px_center] bg-no-repeat" style="background-image: url(/assets/home-header-bg-dfebff2d.svg)">
+                    <div class="flex flex-row gap-3 mb-4 items-center w-fit mx-auto">
+                        <img alt="Sure Logo" class="inline w-32" src="/assets/icon-maybe-color-64552140.svg"/>
+                    </div>
+                    <h1 class="text-[3.5rem] md:text-[4.5rem] text-gray-700 max-w-[650px] mx-auto leading-[calc(1em+4px)] tracking-[-0.04em] font-medium mb-4">
+                        The personal finance app for everyone <br/>
+                        <span class="text-gray-400">(by everyone)</span>
+                    </h1>
+                    <p class="text-xl font-normal leading-[1.4] text-gray-400 mb-4 w-full max-w-[600px] mx-auto">Sure is an all-in-one personal finance platform. Track, optimize, grow, and manage your money through every stage of life.</p>
+                    <div class="mb-6">
+                        <div class="flex flex-col justify-center items-center gap-5">
+                            <a target="_blank" rel="noopener noreferrer" class="group relative inline-flex h-11 animate-rainbow cursor-pointer items-center justify-center rounded-lg border-0 bg-[length:200%] px-4 py-2 font-medium text-white transition-colors [background-clip:padding-box,border-box,border-box] [background-origin:border-box] [border:calc(0.08*1rem)_solid_transparent] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 before:absolute before:bottom-[-20%] before:left-1/2 before:z-0 before:h-1/5 before:w-3/5 before:-translate-x-1/2 before:animate-rainbow before:bg-[linear-gradient(90deg,hsl(var(--color-1)),hsl(var(--color-5)),hsl(var(--color-3)),hsl(var(--color-4)),hsl(var(--color-2)))] before:bg-[length:200%] before:[filter:blur(calc(0.8*1rem))] bg-[linear-gradient(#121213,#121213),linear-gradient(#121213_50%,rgba(18,18,19,0.6)_80%,rgba(18,18,19,0)),linear-gradient(90deg,hsl(var(--color-1)),hsl(var(--color-5)),hsl(var(--color-3)),hsl(var(--color-4)),hsl(var(--color-2)))]" href="https://app.sure.am/sessions/new">🚀 Try it (sample data!)</a>
+                        </div>
+                    </div>
+                    <div class="mb-9 inline-flex items-center backdrop-blur rounded-3xl gap-3">
+                        <a target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 border shadow-xs backdrop-blur border-black/10 rounded-xl bg-white px-2 py-1.5 hover:bg-gray-50 transition-colors" href="https://github.com/we-promise/sure">
+                            <img alt="github" class="h-5 w-5 inline" src="/assets/badge-github-8f7edea1.svg"/>
+                        </a>
+                        <a target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 border shadow-xs backdrop-blur border-black/10 rounded-xl bg-white px-2 py-1.5 hover:bg-gray-50 transition-colors" href="https://discord.gg/36ZGBsxYEK">
+                            <img alt="discord" class="h-5 w-5 inline" src="/assets/badge-discord-02531297.svg"/>
+                        </a>
+                    </div>
+                    <img alt="Sure Open Source" class="max-w-[1140px] mx-auto w-full px-4 header-effects" src="/assets/maybe-home-hero-693711d6.png"/>
+                </section>
+            </article>
+            <article class="bg-gradient-to-b from-white/0 via-white via-[8%] to-white rounded-b-xl mb-20">
+                <section class="bg-contain bg-[top] bg-no-repeat" style="background-image: url(/assets/home-content-bg-07236b00.svg)">
+                    <div class="mx-auto px-4">
+                        <h2 class="text-center font-medium text-[3.5rem] leading-[3.75rem] tracking-[-0.05em] -mb-[0.25em]">
+                            Add anything,<br/>
+                            <span class="text-gray-400">yes anything</span>
+                        </h2>
+                        <img alt="Sure Add Anything" class="w-full max-w-[580px] mx-auto mb-[56px] header-effects" src="/assets/home-add-anything-94120c1c.png"/>
+                        <h3 class="mb-[72px] max-w-[710px] text-[2rem] leading-[calc(2.5rem+4px)] tracking-[-0.03em] text-gray-400 text-center mx-auto">
+                            Track your <span class="text-gray-900">bank accounts </span>
+                            <img alt="bank logos" class="inline" src="/assets/home-add-anything-bank-accounts-781fdc2a.svg"/>
+                            , check how your <span class="text-gray-900">stocks</span>
+                            <img alt="stock logos" class="inline md:w-auto" src="/assets/home-add-anything-stocks-3befdc03.svg"/>
+                            and  <span class="text-gray-900">crypto </span>
+                            <img alt="crypto logos" class="inline md:w-auto" src="/assets/home-add-anything-crypto-0d8a6825.svg"/>
+                            are doing, and monitor your <span class="text-gray-900">everything</span>
+                            else
+        <img alt="credit card logos" class="inline md:w-auto" src="/assets/home-add-anything-assets-762c5301.svg"/>
+                            in any <span class="text-gray-900">currency</span>
+                            <img alt="currency logos" class="inline md:w-auto" src="/assets/home-add-anything-currency-51b795a3.svg"/>all in one place. 
+                        </h3>
+                        <div class="max-w-[1140px] mx-auto grid grid-cols-1 md:grid-cols-3 text-base leading-[1.4] gap-6 mb-[120px]">
+                            <div class="flex flex-col gap-6">
+                                <img alt="Sure: Link Everything" class="w-full" src="/assets/home-add-anything-link-assets-bfe78201.png"/>
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-medium text-gray-900">Link everything automagically</h4>
+                                    <p class="text-gray-400">Over 10,000+ institutions to choose from when linking all your accounts.</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-6">
+                                <img alt="Sure: All Your Assets &amp; Debts Charted" class="w-full" src="/assets/home-add-anything-charted-2a66f97c.png"/>
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-medium text-gray-900">All your assets & debts charted</h4>
+                                    <p class="text-gray-400">Visualize your accounts with charts, making it easy to understand at a glance.</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-6">
+                                <img alt="Sure: Manual Import" class="w-full" src="/assets/home-add-anything-manual-too-2d798dce.png"/>
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-medium text-gray-900">Prefer manual? No problem</h4>
+                                    <p class="text-gray-400">Add any account manually with custom built flows and import accounts via CSV.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="max-w-[1140px] mx-auto px-4">
+                    <h2 class="text-[3.5rem] text-center font-medium leading-[3.75rem] tracking-[-0.05em] -mb-[0.25em]">
+                        Transactions <br/>
+                        <span class="text-gray-400">handled your way</span>
+                    </h2>
+                    <img alt="Sure Transactions" class="w-full max-w-[915px] mx-auto mb-[56px] header-effects" src="/assets/home-transactions-e1ba6f14.png"/>
+                    <div class="flex flex-col text-center max-w-[762px] mx-auto mb-[4.5rem] text-[2rem] tracking-[-0.03em] leading-[28px] text-gray-400">
+                        <h3 class="mb-8 max-w-[672px] mx-auto">
+                            Create a new <span class="text-gray-900">income</span>
+                            <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-add-a1bbc7fc.svg"/>
+                            <span class="text-gray-900">expense</span>
+                            <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-subtract-ec48ec09.svg"/>
+                            <span class="text-gray-900">or transfer</span>
+                            <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-flow-644b5771.svg"/>transaction
+                        </h3>
+                        <h3 class="mb-8 max-w-[560px] mx-auto">
+                            <span class="text-gray-900">Edit</span>
+                            it <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-pencil-ac84d683.svg"/>
+                            add custom <span class="text-gray-900">categories</span>
+                            <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-customize-2f998cf2.svg"/>
+                            <span class="text-gray-900">merchants</span>
+                            <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-shop-44d94f06.svg"/>
+                            and <span class="text-gray-900">tags</span>
+                            <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-tags-ff158deb.svg"/>
+                        </h3>
+                        <h3 class="max-w-[560px] mx-auto">
+                            Create <span class="text-gray-900">filters</span>
+                            <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-filter-ceab064d.svg"/>
+                            <span class="text-gray-900">Import</span>
+                            via CSV <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-import-1f26d1d3.svg"/>
+                        </h3>
+                        <h3 class="max-w-[560px] mx-auto">
+                            <span class="text-gray-900">Link</span>
+                            transactions <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-link-3ba563bd.svg"/>
+                            Set up <span class="text-gray-900">rules</span>
+                            <img alt="Sure Logo" class="inline w-8 md:w-auto" src="/assets/filled-board-242f02d9.svg"/>and more
+                        </h3>
+                    </div>
+                    <div class="max-w-[1140px] mx-auto grid grid-cols-1 md:grid-cols-3 text-base leading-[1.4] gap-6 mb-[120px]">
+                        <div class="flex flex-col gap-6">
+                            <img alt="Sure: Stay on top of every transaction" class="w-full" src="/assets/home-transactions-stay-on-top-6aa577b0.png"/>
+                            <div class="flex flex-col gap-1">
+                                <h4 class="font-medium text-gray-900">Stay on top of every transaction</h4>
+                                <p class="text-gray-400">Easily track and organize your spending &mdash; add details, link transfers, and keep in sync.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-6">
+                            <img alt="Sure: Find exactly what you need, instantly" class="w-full" src="/assets/home-transactions-find-exact-d5975335.png"/>
+                            <div class="flex flex-col gap-1">
+                                <h4 class="font-medium text-gray-900">Find exactly what you need, instantly</h4>
+                                <p class="text-gray-400">Filter transactions by date, account, category, merchant and more to get precise results.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-6">
+                            <img alt="Sure: Automate your transactions, your way" class="w-full" src="/assets/home-transactions-automate-1a0d7e80.png"/>
+                            <div class="flex flex-col gap-1">
+                                <h4 class="font-medium text-gray-900">Automate your transactions, your way</h4>
+                                <p class="text-gray-400">Create rules to categorize transactions—saving time and organizing finances.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section>
+                    <div class="mx-auto px-4">
+                        <h2 class="text-center font-medium text-[3.5rem] leading-[3.75rem] tracking-[-0.05em] -mb-[0.25em]">
+                            Budgeting,<br/>
+                            <span class="text-gray-400">made simple</span>
+                        </h2>
+                        <img alt="Sure Budgeting" class="max-w-[572px] w-full mx-auto mb-[56px] header-effects" src="/assets/home-budgeting-header-7568d204.png"/>
+                        <h3 class="mb-[72px] max-w-[550px] text-[2rem] leading-[calc(2.5rem+4px)] tracking-[-0.03em] text-gray-400 text-center mx-auto">
+                            Customize <span class="text-gray-900">category budgets</span>
+                            <img alt="bank logos" class="inline" src="/assets/home-budgeting-customize-1b128221.svg"/>
+                            , set <span class="text-gray-900">smart allocations</span>
+                            <img alt="stock logos" class="inline md:w-auto" src="/assets/home-budgeting-smart-alloc-2be66f4b.svg"/>
+                            and stay on top of <span class="text-gray-900">category</span>
+                            <img alt="credit card logos" class="inline md:w-auto" src="/assets/home-budgeting-categories-96923ea8.svg"/>
+                        </h3>
+                        <div class="max-w-[1140px] mx-auto grid grid-cols-1 md:grid-cols-3 text-base leading-[1.4] gap-6 pb-20">
+                            <div class="flex flex-col gap-6">
+                                <img alt="Sure: Setup and customize your budget" class="w-full" src="/assets/home-budgeting-setup-e4c3de52.png"/>
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-medium text-gray-900">Setup and customize your budget</h4>
+                                    <p class="text-gray-400">Monitor category balances so you always know how much is left to spend.</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-6">
+                                <img alt="Sure: Track spending and stay in control" class="w-full" src="/assets/home-budgeting-track-spending-4e7537ce.png"/>
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-medium text-gray-900">Track spending and stay in control</h4>
+                                    <p class="text-gray-400">See where your money goes &mdash; monitor overages, compare spending trends, and adjust as needed.</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-6">
+                                <img alt="Sure: Optimize your budget" class="w-full" src="/assets/home-budgeting-optimize-04e784e3.png"/>
+                                <div class="flex flex-col gap-1">
+                                    <h4 class="font-medium text-gray-900">Optimize your budget</h4>
+                                    <p class="text-gray-400">Setup smart allocations and make smarter financial decisions.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            <section class="mb-[5.5rem] px-4">
+                <h2 class="text-center font-medium text-[3rem] md:text-[3.5rem] leading-[3.75rem] tracking-[-0.05em] mb-[3.5rem]">
+                    Uncompromising Security <br/>
+                    <span class="text-gray-400">Radical Transparency</span>
+                </h2>
+                <div class="max-w-[1140px] mx-auto grid grid-cols-1 md:grid-cols-3 text-base leading-[1.4] gap-10 md:gap-6 mb-[120px]">
+                    <div class="flex flex-col gap-4">
+                        <img alt="Sure: Secure by design" class="w-full" src="/assets/home-transparency-secure-56fb2fd3.png"/>
+                        <div class="bg-white border-gray-200 border-2 md:mb-4 w-10 h-10 grid place-items-center rounded-full">
+                            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h2 class="font-medium">Secure by design</h2>
+                            <p class="text-gray-600 md:mb-6">We treat your financial data like we'd want ours to be treated, by using strong encryption and secure authentication.</p>
+                        </div>
+                        <a class="text-gray-800 font-medium flex items-center gap-2" href="https://github.com/we-promise/sure">
+                            Ask about security
+        
+                            <span class="bg-gray-200 w-6 h-6 grid place-items-center rounded-full">
+                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+                                    <path d="M7 7h10v10"></path>
+                                    <path d="M7 17 17 7"></path>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                    <div class="flex flex-col gap-4">
+                        <img alt="Sure: Open source" class="w-full" src="/assets/home-transparency-open-source-b37b782e.png"/>
+                        <div class="bg-white border-gray-200 border-2 md:mb-4 w-10 h-10 grid place-items-center rounded-full">
+                            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                <path d="m18 16 4-4-4-4"></path>
+                                <path d="m6 8-4 4 4 4"></path>
+                                <path d="m14.5 4-5 16"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h2 class="font-medium">Open source</h2>
+                            <p class="text-gray-600 md:mb-6">We believe financial tools should be transparent. Sure is open-source - you can review the code, contribute, or self-host for full control.</p>
+                        </div>
+                        <a class="text-gray-800 font-medium flex items-center gap-2" href="https://github.com/we-promise/sure">
+                            Start contributing
+        
+                            <span class="bg-gray-200 w-6 h-6 grid place-items-center rounded-full">
+                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+                                    <path d="M7 7h10v10"></path>
+                                    <path d="M7 17 17 7"></path>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                    <div class="flex flex-col gap-4">
+                        <img alt="Sure: Built in public" class="w-full" src="/assets/home-transparency-built-in-public-512b5ba6.png"/>
+                        <div class="bg-white border-gray-200 border-2 md:mb-4 w-10 h-10 grid place-items-center rounded-full">
+                            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                                <path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"></path>
+                                <path d="m18 15-2-2"></path>
+                                <path d="m15 18-2-2"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h2 class="font-medium">Built in public</h2>
+                            <p class="text-gray-600 md:mb-6">No hidden agendas, no gatekeeping-just a transparent, community-driven approach to creating the best financial tool possible.</p>
+                        </div>
+                        <a class="text-gray-800 font-medium flex items-center gap-2" href="https://github.com/we-promise/sure">
+                            Join community
+        
+                            <span class="bg-gray-200 w-6 h-6 grid place-items-center rounded-full">
+                                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+                                    <path d="M7 7h10v10"></path>
+                                    <path d="M7 17 17 7"></path>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="max-w-[1408px] mx-auto mb-5">
+                <section class="max-w-[1408px] mx-auto mb-5 rounded-2xl overflow-hidden" style="background: radial-gradient(circle at center, #242424, #171717 100%);">
+                    <div class="flex flex-col gap-6 bg-[top_center] bg-no-repeat" style="background-image: url(/assets/ai-big-m-8bc910da.svg); background-size: auto;">
+                        <div class="mx-auto text-center max-w-[720px] mb-8">
+                            <img alt="Sure Screenshot" class="w-[180px]  mx-auto" src="/assets/maybe-ai-03687d5c.png"/>
+                            <h2 class="font-medium text-white text-[3.5rem] leading-[3.75rem] tracking-[-0.05em] mb-[-0.25em]">
+                                One more thing. <br/>
+                                <span class="text-gray-400">And yes, it's AI.</span>
+                            </h2>
+                            <img alt="Sure Screenshot" class="max-w-[484px] w-full px-4 mx-auto mb-[56px] prompt-input-effects" src="/assets/assistant-dark-prompter-b0aa1dbb.svg"/>
+                            <h3 class="mb-[72px] text-[2rem] leading-[1.8rem] tracking-[-0.03em] text-gray-500 text-center mx-auto">
+                                Ask <span class="text-white">anything</span>
+                                like <img alt="bank logos" class="inline" src="/assets/ai-how-portfolio-f66e6a77.svg"/>
+                                or
+        <img alt="stock logos" class="inline -mt-1" src="/assets/ai-unusual-spend-e269d7e3.svg"/>
+                                or even
+        <img alt="credit card logos" class="inline -mt-1" src="/assets/ai-simulate-worth-aab0bea9.svg"/>
+                                and get answered, <span class="text-white">really fast.</span>
+                            </h3>
+                            <a class="text-gray-800 text-center font-medium flex justify-center items-center gap-2" href="/features/assistant">
+                                <span class="text-white font-medium">Explore Sure AI</span>
+                                <span class="bg-gray-700 w-6 h-6 grid place-items-center rounded-full">
+                                    <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white w-4 h-4">
+                                        <path d="M7 7h10v10"></path>
+                                        <path d="M7 17 17 7"></path>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center -mb-10">
+                        <div class="flex flex-row mx-auto justify-center overflow-hidden">
+                            <img alt="Sure Screenshot" class="" src="/assets/ai-analyze-fd32e42f.svg"/>
+                            <img alt="Sure Screenshot" class="" src="/assets/ai-forecast-cd552ac1.svg"/>
+                            <img alt="Sure Screenshot" class="" src="/assets/ai-compare-21562038.svg"/>
+                            <img alt="Sure Screenshot" class="" src="/assets/ai-find-patterns-e6beccb4.svg"/>
+                            <img alt="Sure Screenshot" class="" src="/assets/ai-summarize-ba23ce93.svg"/>
+                        </div>
+                        <div class="flex flex-row gap-4 mx-auto justify-center overflow-hidden -mb-[12px]">
+                            <img alt="Sure Screenshot" class="w-[300px]" src="/assets/ai-dark-spent-a3059784.png"/>
+                            <img alt="Sure Screenshot" class="w-[300px]" src="/assets/ai-dark-spent-bar-89525a3f.png"/>
+                            <img alt="Sure Screenshot" class="w-[300px]" src="/assets/ai-dark-stocks-af0ecbdc.png"/>
+                            <img alt="Sure Screenshot" class="w-[300px]" src="/assets/ai-dark-stocks-compare-60b52102.png"/>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </main>
+        <footer class="bg-contain bg-top bg-no-repeat w-full p-0 pt-20" style="background-image: url(/assets/footer-cta-bg-edb25d3d.svg)">
+            <div class="text-center overflow-hidden mb-[8rem]">
+                <div class="mx-auto max-w-96">
+                    <img alt="Sure Logo" style="width: 115px; margin-left: -22px;" class="inline" src="/assets/icon-maybe-color-64552140.svg"/>
+                    <h2 class="text-gray-700 font-medium leading-[1.1] text-5xl tracking-[-0.05] max-w-xl mb-2">
+      Turn your maybe, 
+</ br>into a sure thing
+  </ h2><p class="text-gray-500 mb-4 leading-[1.4]">Start taking control of your money today.</p>
+<div class="flex flex-col justify-center items-center gap-5">
+    <a target="_blank" rel="noopener noreferrer" class="group relative inline-flex h-11 animate-rainbow cursor-pointer items-center justify-center rounded-lg border-0 bg-[length:200%] px-4 py-2 font-medium text-white transition-colors [background-clip:padding-box,border-box,border-box] [background-origin:border-box] [border:calc(0.08*1rem)_solid_transparent] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 before:absolute before:bottom-[-20%] before:left-1/2 before:z-0 before:h-1/5 before:w-3/5 before:-translate-x-1/2 before:animate-rainbow before:bg-[linear-gradient(90deg,hsl(var(--color-1)),hsl(var(--color-5)),hsl(var(--color-3)),hsl(var(--color-4)),hsl(var(--color-2)))] before:bg-[length:200%] before:[filter:blur(calc(0.8*1rem))] bg-[linear-gradient(#121213,#121213),linear-gradient(#121213_50%,rgba(18,18,19,0.6)_80%,rgba(18,18,19,0)),linear-gradient(90deg,hsl(var(--color-1)),hsl(var(--color-5)),hsl(var(--color-3)),hsl(var(--color-4)),hsl(var(--color-2)))]" href="https://app.sure.am/sessions/new">🚀 Try it (sample data!)</a>
+</div>
+</ div></ div>
+<section class="w-full pb-8 px-4 xl:px-0 mx-auto">
+    <div class="max-w-6xl mx-auto mb-16 flex flex-col justify-between gap-x-4 md:flex-row">
+        <div class="flex flex-col gap-y-4 mb-10 md:mb-0">
+            <div>
+                <a href="/">
+                    <img alt="Sure Logo" class="h-6 inline" src="/assets/logo-313d1266.svg"/>
+                </a>
+            </div>
+            <p class="text-sm leading-[1.3] text-gray-500">The personal finance app for everyone (by everyone).</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-sm leading-6 text-gray-500">
+            <div>
+                <h4 class="font-mono mb-4 text-sm leading-[1.3] uppercase text-gray-800">Product</h4>
+                <ul class="flex flex-col gap-y-1">
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/features/tracking">Tracking</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/features/transactions">Transactions</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/features/budgeting">Budgeting</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/features/assistant">Assistant</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-mono mb-4 text-sm leading-[1.3] uppercase text-gray-800">Resources</h4>
+                <ul class="flex flex-col gap-y-1">
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="https://docs.sure.am">Documentation</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="https://discord.gg/36ZGBsxYEK">Join Community</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="https://github.com/we-promise/sure">Contribute</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-mono mb-4 text-sm leading-[1.3] uppercase text-gray-800">Tools</h4>
+                <ul class="flex flex-col gap-y-1">
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/tools/compound-interest-calculator">Compound Interest Calculator</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/tools/roi-calculator">ROI Calculator</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/tools/financial-freedom-calculator">Financial Freedom Calculator</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/tools/exchange-rate-calculator">Exchange Rate Calculator</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/tools">All Tools</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-mono mb-4 text-sm leading-[1.3] uppercase text-gray-800">Legal</h4>
+                <ul class="flex flex-col gap-y-1 mb-10">
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/privacy">Privacy Policy</a>
+                    </li>
+                    <li>
+                        <a class="hover:text-gray-900 transition-all duration-150 ease-in-out" href="/tos">Terms of Service</a>
+                    </li>
+                </ul>
+                <h4 class="font-mono mb-4 text-sm leading-[1.3] uppercase text-gray-800">Connect</h4>
+                <ul class="flex flex-row gap-x-6">
+                    <li>
+                        <ul>
+                            <a class="transition-all duration-250 ease-in-out opacity-45 hover:opacity-100" href="https://discord.gg/36ZGBsxYEK">
+                                <img alt="Discord" class="w-6 h-6" src="/assets/footer-discord-b5cd74ad.svg"/>
+                            </a>
+                        </ul>
+                    </li>
+                    <li>
+                        <ul>
+                            <a class="transition-all duration-250 ease-in-out opacity-45 hover:opacity-100" href="https://github.com/we-promise/sure">
+                                <img alt="GitHub" class="w-6 h-6" src="/assets/badge-github-8f7edea1.svg"/>
+                            </a>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-6 md:px-4 flex flex-col text-sm leading-[1.3] text-center justify-center text-gray-500 md:justify-between md:flex-row md:text-left">
+        <p class="mb-4 md:mb-0">&copy; 2026 Sure Finances, LLC</p>
+        <p class="flex gap-2 items-center justify-center md:justify-end">
+            Built by people around the world 
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 inline">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+            </svg>
+        </p>
+    </div>
+</section>
+<img alt="Sure Stripe" class="object-cover w-full h-[6px]" src="/assets/border-strip-2574f851.svg"/>
+</ footer></ body></ html>
